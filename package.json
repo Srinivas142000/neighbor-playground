@@ -1,0 +1,20 @@
+{
+  "name": "neighbor-playground",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "cd ../CS6120_FinalProject && python ../neighbor-playground/scripts/build_data.py && cd ../neighbor-playground && python scripts/build_links.py"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.5.2",
+    "vite": "6.3.5"
+  }
+}
