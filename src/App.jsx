@@ -23,7 +23,8 @@ export default function App() {
   return (
     <>
       <header className="head">
-        <h1>Neighbor Playground</h1>
+        <h1>Neighbor Playground - Lost in the Neighbor: Indonesian as a Hidden Pivot in LLM Translation
+</h1>
         <p>Tinker with what our models do with words from Indonesia's local languages. Every node, line and number is a recorded result from the Lost in the Neighbor experiments; nothing runs live.</p>
         <nav className="tabs" aria-label="Research question">
           {MODES.map(([k, t, s]) => (
